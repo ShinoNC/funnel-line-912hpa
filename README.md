@@ -39,8 +39,9 @@ wreck the truck; detour on the roads and the cell may die first.
   title screen resumes at the county board
 - N toggles the orange route line — navigating by road signs alone
   pays a sign-nav bonus on delivery
-- Controls: WASD/arrows drive and walk, E talk / enter truck,
-  SHIFT boost or sprint, SPACE brake / winch anchor, M county map,
+- Controls: WASD/arrows point the truck (and walk) in that screen
+  direction, E talk / enter truck, SHIFT boost or sprint,
+  SPACE brake / winch anchor, M county map,
   L map labels,
   N route line, P pause, H help
 - Content length, honestly: 5 cells, 27 tasks, 12 landmarks,
@@ -51,6 +52,4 @@ wreck the truck; detour on the roads and the cell may die first.
   play, but they repeat the same county and tasks
 
 Static files, no network. Open `game/index.html` in a desktop browser.
-Source is split by job: `game/js/county-map-landmarks-people.js`
-(world data), `game/js/route-rescue-logic.js` (input, driving,
-escort, funnel), `game/js/render-funnel-hud-screens.js` (drawing).
+The game is that single HTML file.
